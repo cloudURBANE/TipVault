@@ -1,0 +1,2 @@
+# TipVault
+A Tipping platform
